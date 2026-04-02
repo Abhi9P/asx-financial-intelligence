@@ -240,8 +240,8 @@ The system handles three types of questions, each routing through a different ag
 ## Author
 
 Built by **[Your Name]**
-- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- GitHub: [github.com/your-username](https://github.com/your-username)
+- LinkedIn: www.linkedin.com/in/abhi9p
+- GitHub: https://github.com/Abhi9P
 
 ---
 
